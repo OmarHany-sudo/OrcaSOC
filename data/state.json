@@ -1,9 +1,7 @@
 {
-  "last_run": "2026-12-19T21:51:52.865506",
+  "last_run": "2026-12-20T00:18:02.941664",
   "last_update_id": 753263075,
   "processed_urls": [
-    "https://aws.amazon.com/security/security-bulletins/2026-104-aws/",
-    "https://bytescan.net/CVE/CVE-2026-36433.html",
     "https://github.com/bb1nfosec/daybreak-lazarus",
     "https://gist.github.com/mrtantoine/4311aa0c267c7a77c15d292820eb3c36",
     "https://github.com/ZeroDayVPN/CVE-2026-41089-Netlogon",
@@ -5001,11 +4999,11 @@
     "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US",
     "https://huggingface.co/mradermacher/RedSage-Qwen3-8B-DPO-i1-GGUF",
     "https://github.com/Sdaewa/security-writeups",
-    "https://github.com/nxp-imx/imx-manifest/blob/imx-linux-wrynose/GraphicsChangeLog"
+    "https://github.com/nxp-imx/imx-manifest/blob/imx-linux-wrynose/GraphicsChangeLog",
+    "https://huggingface.co/jessem66/triagelens-artifacts",
+    "https://huggingface.co/Luminia-productions/AETHOS-Cerberus-35B-Shogun-v3.3-GGUF"
   ],
   "processed_hashes": [
-    "0845e809258d933e",
-    "81f1afd00977d61d",
     "60dab8f948243d8b",
     "8ee487e8ab3fa1cb",
     "628157e8f20e3ecf",
@@ -10003,16 +10001,18 @@
     "324a05e62d806432",
     "aaf576b154e2539c",
     "7845dccb3ce6baf6",
-    "d6e63bf91537649a"
+    "d6e63bf91537649a",
+    "02c4581e58fdecf7",
+    "64aa1f6c4393e5fa"
   ],
-  "last_cve_check": "2026-12-19T21:51:34.681879",
+  "last_cve_check": "2026-12-20T00:17:38.879851",
   "last_exploit_check": null,
-  "last_github_check": "2026-12-19T21:51:35.824433",
-  "last_huggingface_check": "2026-12-19T21:51:37.740945",
-  "last_reddit_check": "2026-12-19T21:51:36.162518",
-  "last_rss_check": "2026-12-19T21:51:37.436825",
-  "last_ransomware_check": "2026-12-19T21:51:37.205089",
-  "last_leak_check": "2026-12-19T21:51:36.768740",
+  "last_github_check": "2026-12-20T00:17:40.324439",
+  "last_huggingface_check": "2026-12-20T00:17:43.045392",
+  "last_reddit_check": "2026-12-20T00:17:41.112338",
+  "last_rss_check": "2026-12-20T00:17:40.684380",
+  "last_ransomware_check": "2026-12-20T00:17:41.467826",
+  "last_leak_check": "2026-12-20T00:17:41.183975",
   "daily_counts": {
     "2026-06-01": 98,
     "2026-06-02": 76,
@@ -10215,21 +10215,22 @@
     "2026-12-16": 45,
     "2026-12-17": 50,
     "2026-12-18": 68,
-    "2026-12-19": 56
+    "2026-12-19": 56,
+    "2026-12-20": 2
   },
   "total_alerts_sent": 115,
   "total_users_ever": 6,
   "version": "1.0.0",
-  "runs_today": 5,
-  "last_run_date": "2026-12-19",
-  "last_exploitdb_check": "2026-12-19T21:51:35.118592",
-  "last_darkweb_check": "2026-12-19T21:51:36.805556",
-  "last_cisa_check": "2026-12-19T21:51:34.941847",
-  "last_osint_check": "2026-12-19T21:51:35.811792",
-  "last_redteam_check": "2026-12-19T21:51:35.842552",
-  "last_github_poc_check": "2026-12-19T21:51:35.940184",
-  "last_projectdiscovery_check": "2026-12-19T21:51:36.751852",
-  "last_telegram_check": "2026-12-19T21:51:36.257117",
-  "last_papers_check": "2026-12-19T21:51:37.158436",
-  "last_bugbounty_check": "2026-12-19T21:51:39.247150"
+  "runs_today": 1,
+  "last_run_date": "2026-12-20",
+  "last_exploitdb_check": "2026-12-20T00:17:39.367973",
+  "last_darkweb_check": "2026-12-20T00:17:41.177972",
+  "last_cisa_check": "2026-12-20T00:17:39.216568",
+  "last_osint_check": "2026-12-20T00:17:39.774347",
+  "last_redteam_check": "2026-12-20T00:17:39.664790",
+  "last_github_poc_check": "2026-12-20T00:17:40.359452",
+  "last_projectdiscovery_check": "2026-12-20T00:17:41.079316",
+  "last_telegram_check": "2026-12-20T00:17:40.714423",
+  "last_papers_check": "2026-12-20T00:17:41.297477",
+  "last_bugbounty_check": "2026-12-20T00:17:42.974283"
 }
