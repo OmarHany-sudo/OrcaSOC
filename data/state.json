@@ -1,9 +1,7 @@
 {
-  "last_run": "2026-12-20T22:53:20.558431",
+  "last_run": "2026-12-21T01:43:37.204259",
   "last_update_id": 753263075,
   "processed_urls": [
-    "https://huggingface.co/nyxspecter4/kin-cybersecurity-3b",
-    "https://arxiv.org/abs/2609.11814v1",
     "https://lists.apache.org/thread/hrd7o2ylwkkswdyhyzllgqt0f80kyd5y",
     "https://lists.apache.org/thread/fxfjqrdsnksw5f17zs3yqo864lblgv6y",
     "https://lists.apache.org/thread/4qbgcz3k38q30bfbf7hphtomrdc8l8n8",
@@ -5001,11 +4999,11 @@
     "https://www.ibm.com/support/pages/node/7301238",
     "https://www.ibm.com/support/pages/node/7301239",
     "https://www.ibm.com/support/pages/node/7300797",
-    "https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-wr95-2j89-rj7q"
+    "https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-wr95-2j89-rj7q",
+    "https://huggingface.co/0xdR3/apex-flash-1-exl3-4bpw-tensorfold",
+    "https://huggingface.co/HyperionGrayAI/cybermodels-windows-kernel-qa"
   ],
   "processed_hashes": [
-    "cc041db0d2661133",
-    "547b6fbd054f049f",
     "e336a38250f59362",
     "dfe758fce467ae88",
     "dc5ac33ed818a0e1",
@@ -10003,16 +10001,18 @@
     "dbb48414fd0b44da",
     "7fafc9b8b706ac3e",
     "a92edbfbddfd7433",
-    "f8b6240096137953"
+    "f8b6240096137953",
+    "c8deec51b2206893",
+    "a065912054f578de"
   ],
-  "last_cve_check": "2026-12-20T22:52:55.668912",
+  "last_cve_check": "2026-12-21T01:43:21.770005",
   "last_exploit_check": null,
-  "last_github_check": "2026-12-20T22:52:57.207245",
-  "last_huggingface_check": "2026-12-20T22:53:01.580372",
-  "last_reddit_check": "2026-12-20T22:52:57.928674",
-  "last_rss_check": "2026-12-20T22:52:57.687304",
-  "last_ransomware_check": "2026-12-20T22:52:58.568219",
-  "last_leak_check": "2026-12-20T22:52:58.356322",
+  "last_github_check": "2026-12-21T01:42:53.202972",
+  "last_huggingface_check": "2026-12-21T01:42:58.928039",
+  "last_reddit_check": "2026-12-21T01:42:53.531548",
+  "last_rss_check": "2026-12-21T01:42:53.786605",
+  "last_ransomware_check": "2026-12-21T01:42:54.555490",
+  "last_leak_check": "2026-12-21T01:42:53.920181",
   "daily_counts": {
     "2026-06-01": 98,
     "2026-06-02": 76,
@@ -10216,21 +10216,22 @@
     "2026-12-17": 50,
     "2026-12-18": 68,
     "2026-12-19": 56,
-    "2026-12-20": 29
+    "2026-12-20": 29,
+    "2026-12-21": 2
   },
   "total_alerts_sent": 115,
   "total_users_ever": 6,
   "version": "1.0.0",
-  "runs_today": 6,
-  "last_run_date": "2026-12-20",
-  "last_exploitdb_check": "2026-12-20T22:52:56.067773",
-  "last_darkweb_check": "2026-12-20T22:52:58.441906",
-  "last_cisa_check": "2026-12-20T22:52:55.839732",
-  "last_osint_check": "2026-12-20T22:52:57.017999",
-  "last_redteam_check": "2026-12-20T22:52:57.048819",
-  "last_github_poc_check": "2026-12-20T22:52:57.423694",
-  "last_projectdiscovery_check": "2026-12-20T22:52:58.343160",
-  "last_telegram_check": "2026-12-20T22:52:57.789207",
-  "last_papers_check": "2026-12-20T22:52:58.753734",
-  "last_bugbounty_check": "2026-12-20T22:52:59.717004"
+  "runs_today": 1,
+  "last_run_date": "2026-12-21",
+  "last_exploitdb_check": "2026-12-21T01:42:53.123684",
+  "last_darkweb_check": "2026-12-21T01:42:54.587050",
+  "last_cisa_check": "2026-12-21T01:42:52.975849",
+  "last_osint_check": "2026-12-21T01:42:52.841898",
+  "last_redteam_check": "2026-12-21T01:42:52.919949",
+  "last_github_poc_check": "2026-12-21T01:42:53.287605",
+  "last_projectdiscovery_check": "2026-12-21T01:42:54.875456",
+  "last_telegram_check": "2026-12-21T01:42:53.964175",
+  "last_papers_check": "2026-12-21T01:42:54.608447",
+  "last_bugbounty_check": "2026-12-21T01:42:56.054648"
 }
